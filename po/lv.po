@@ -70,7 +70,7 @@ msgstr "_Pasvītras"
 msgid ""
 "Activating this option will replace all spaces in the target filename with "
 "underscores."
-msgstr "Ja šī opcija ir ieslēgta, visas atstarpes mērķa faila nosaukumā tiks aizstātas ar pasvītrām."
+msgstr "Ja šī opcija ir ieslēgta, visas atstarpes mērķa datnes nosaukumā tiks aizstātas ar pasvītrām."
 
 #: ../thunar-plugin/tag-renamer.c:321
 msgid "_Lowercase"
@@ -80,7 +80,7 @@ msgstr "_Mazie burti"
 msgid ""
 "If you activate this, the resulting filename will only contain lowercase "
 "letters."
-msgstr "Ja šo ieslēgsiet, iegūtajā faila nosaukumā būs tikai mazie burti."
+msgstr "Ja šo ieslēgsiet, iegūtajā datnes nosaukumā būs tikai mazie burti."
 
 #: ../thunar-plugin/tag-renamer.c:466 ../thunar-plugin/audio-tags-page.c:183
 msgid "Unknown Artist"
@@ -97,7 +97,7 @@ msgstr "Rediģēt _birkas"
 
 #: ../thunar-plugin/tag-renamer.c:629
 msgid "Edit ID3/OGG tags of this file."
-msgstr "Rediģēt šī faila ID3/OGG birkas."
+msgstr "Rediģēt šīs datnes ID3/OGG birkas."
 
 #: ../thunar-plugin/tag-renamer.c:648
 msgid "Tag Help"
@@ -157,7 +157,7 @@ msgstr "<b>Izpildītājs:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:373
 msgid "Enter the name of the artist or author of this file here."
-msgstr "Ievadiet šeit šī faila izpildītāja vai autora vārdu."
+msgstr "Ievadiet šeit šīs datnes izpildītāja vai autora vārdu."
 
 #: ../thunar-plugin/audio-tags-page.c:382
 msgid "<b>Title:</b>"
@@ -237,11 +237,11 @@ msgstr "%d Hz"
 
 #: ../thunar-plugin/audio-tags-page.c:1017
 msgid "<b>Filename:</b>"
-msgstr "<b>Faila nosaukums:</b>"
+msgstr "<b>Datnes nosaukums:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:1030
 msgid "<b>Filesize:</b>"
-msgstr "<b>Faila izmērs:</b>"
+msgstr "<b>Datnes izmērs:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:1043
 msgid "<b>MIME Type:</b>"
@@ -270,7 +270,7 @@ msgstr "_Informācija"
 
 #: ../thunar-plugin/audio-tags-page.c:1196
 msgid "Display more detailed information about this audio file."
-msgstr "Rādīt sīkāku informāciju par šo audio failu."
+msgstr "Rādīt sīkāku informāciju par šo audio datni."
 
 #: ../thunar-plugin/audio-tags-page.c:1205
 msgid "Save audio tags."
