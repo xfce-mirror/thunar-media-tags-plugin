@@ -23,27 +23,27 @@ msgstr "სათაური"
 
 #: ../thunar-plugin/tag-renamer.c:60
 msgid "Artist - Title"
-msgstr ""
+msgstr "შემსრულებელი - სახელი"
 
 #: ../thunar-plugin/tag-renamer.c:61
 msgid "Track - Title"
-msgstr ""
+msgstr "ტრეკი - სახელი"
 
 #: ../thunar-plugin/tag-renamer.c:62
 msgid "Track - Artist - Title"
-msgstr ""
+msgstr "ტრეკი - შემსრულებელი - სახელი"
 
 #: ../thunar-plugin/tag-renamer.c:63
 msgid "Track. Title"
-msgstr ""
+msgstr "ტრეკი. სახელი"
 
 #: ../thunar-plugin/tag-renamer.c:64
 msgid "Track. Artist - Title"
-msgstr ""
+msgstr "ტრეკი. შემსრულებელი - სახელი"
 
 #: ../thunar-plugin/tag-renamer.c:65
 msgid "Artist - Track - Title"
-msgstr ""
+msgstr "შემსრულებელი - ტრეკი - სათაური"
 
 #: ../thunar-plugin/tag-renamer.c:67
 msgid "Custom"
@@ -52,7 +52,7 @@ msgstr "ხელით"
 #. Custom format
 #: ../thunar-plugin/tag-renamer.c:243
 msgid "Cust_om format:"
-msgstr ""
+msgstr "მ_ორგებული ფორმატი:"
 
 #. Format label
 #: ../thunar-plugin/tag-renamer.c:272
@@ -61,23 +61,23 @@ msgstr "_ფორმატი:"
 
 #: ../thunar-plugin/tag-renamer.c:314
 msgid "_Underscores"
-msgstr ""
+msgstr "ქვედახაზები"
 
 #: ../thunar-plugin/tag-renamer.c:316
 msgid ""
 "Activating this option will replace all spaces in the target filename with "
 "underscores."
-msgstr ""
+msgstr "ამ პარამეტრის ჩართვა სამიზნე ფაილის სახელში ყველა ჰარეს ქვედა ტირეთი ჩაანაცვლებს."
 
 #: ../thunar-plugin/tag-renamer.c:321
 msgid "_Lowercase"
-msgstr ""
+msgstr "მხედრუ_ლი"
 
 #: ../thunar-plugin/tag-renamer.c:323
 msgid ""
 "If you activate this, the resulting filename will only contain lowercase "
 "letters."
-msgstr ""
+msgstr "თუ ამას გაააქტიურებთ, მიღებული ფაილის სახელი, მხოლოდ, მხედრულ ასოებს შეიცავს."
 
 #: ../thunar-plugin/tag-renamer.c:466 ../thunar-plugin/audio-tags-page.c:183
 msgid "Unknown Artist"
@@ -90,15 +90,15 @@ msgstr "უცნობი სათაური"
 #. Edit tags action
 #: ../thunar-plugin/tag-renamer.c:629
 msgid "Edit _Tags"
-msgstr ""
+msgstr "_ჭდეების ჩასწორება"
 
 #: ../thunar-plugin/tag-renamer.c:629
 msgid "Edit ID3/OGG tags of this file."
-msgstr ""
+msgstr "ამ ფაილის ID3/OGG ჭდეების ჩასწორება."
 
 #: ../thunar-plugin/tag-renamer.c:648
 msgid "Tag Help"
-msgstr ""
+msgstr "ჭდის დახმარება"
 
 #: ../thunar-plugin/tag-renamer.c:659
 msgid "Artist"
@@ -126,7 +126,7 @@ msgstr "კომენტარი"
 
 #: ../thunar-plugin/tag-renamer.c:719
 msgid "Audio Tags"
-msgstr ""
+msgstr "აუდიოს ჭდეები"
 
 #: ../thunar-plugin/audio-tags-page.c:196
 msgid "Unknown Album"
@@ -134,11 +134,11 @@ msgstr "უცნობი ალბომი"
 
 #: ../thunar-plugin/audio-tags-page.c:328
 msgid "<b>Track:</b>"
-msgstr ""
+msgstr "<b>ტრეკი:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:338
 msgid "Enter the track number here."
-msgstr ""
+msgstr "აქ შეიყვანეთ ტრეკის ნომერი."
 
 #: ../thunar-plugin/audio-tags-page.c:347
 msgid "<b>Year:</b>"
@@ -146,7 +146,7 @@ msgstr "<b>წელი:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:357
 msgid "Enter the release year here."
-msgstr ""
+msgstr "აქ შეიყვანეთ გამოშვების წელი."
 
 #: ../thunar-plugin/audio-tags-page.c:366
 msgid "<b>Artist:</b>"
@@ -154,7 +154,7 @@ msgstr "<b>შემსრულებელი:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:373
 msgid "Enter the name of the artist or author of this file here."
-msgstr ""
+msgstr "აქ შეიყვანეთ ამ ფაილის შემსრულებლის ან ავტორის სახელი."
 
 #: ../thunar-plugin/audio-tags-page.c:382
 msgid "<b>Title:</b>"
@@ -162,7 +162,7 @@ msgstr "<b>სათაური</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:389
 msgid "Enter the song title here."
-msgstr ""
+msgstr "აქ შეიყვანეთ სიმღერის სათაური."
 
 #: ../thunar-plugin/audio-tags-page.c:397
 msgid "<b>Album:</b>"
@@ -170,7 +170,7 @@ msgstr "<b>ალბომი:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:404
 msgid "Enter the album/record title here."
-msgstr ""
+msgstr "აქ შეიყვანეთ ალბომის/ჩანაწერის სათაური."
 
 #: ../thunar-plugin/audio-tags-page.c:412
 msgid "<b>Comment:</b>"
@@ -178,7 +178,7 @@ msgstr "<b>კომენტარი:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:419
 msgid "Enter your comments here."
-msgstr ""
+msgstr "აქ შეიყვანეთ თქვენი კომენტარები."
 
 #: ../thunar-plugin/audio-tags-page.c:427
 msgid "<b>Genre:</b>"
@@ -186,7 +186,7 @@ msgstr "<b>ჟანრი:</b>"
 
 #: ../thunar-plugin/audio-tags-page.c:434
 msgid "Select or enter the genre of this song here."
-msgstr ""
+msgstr "აქ აირჩიეთ ან შეიყვანეთ ამ სიმღერის ჟანრი."
 
 #: ../thunar-plugin/audio-tags-page.c:528
 msgid "Audio"
@@ -211,7 +211,7 @@ msgstr "_შენახვა"
 #. Create dialog
 #: ../thunar-plugin/audio-tags-page.c:982
 msgid "Audio Information"
-msgstr ""
+msgstr "ინფორმაცია ხმის შესახებ"
 
 #: ../thunar-plugin/audio-tags-page.c:985
 msgid "_Close"
@@ -220,7 +220,7 @@ msgstr "და_ხურვა"
 #: ../thunar-plugin/audio-tags-page.c:991
 #, c-format
 msgid "%d:%02d Minutes"
-msgstr ""
+msgstr "%d:%02d წუთი"
 
 #: ../thunar-plugin/audio-tags-page.c:992
 #, c-format
@@ -267,8 +267,8 @@ msgstr "_ინფორმაცია"
 
 #: ../thunar-plugin/audio-tags-page.c:1196
 msgid "Display more detailed information about this audio file."
-msgstr ""
+msgstr "უფრო დეტალური ინფორმაციის ჩვენება ამ აუდიოფაილის შესახებ."
 
 #: ../thunar-plugin/audio-tags-page.c:1205
 msgid "Save audio tags."
-msgstr ""
+msgstr "აუდიოს ჭდეების შენახვა."
