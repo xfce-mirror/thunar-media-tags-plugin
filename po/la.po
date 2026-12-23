@@ -1,0 +1,274 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Thunar Plugins\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-05-30 00:46+0200\n"
+"PO-Revision-Date: 2013-07-03 18:09+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/thunar-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../thunar-plugin/tag-renamer.c:59 ../thunar-plugin/tag-renamer.c:659
+msgid "Title"
+msgstr "Titulus"
+
+#: ../thunar-plugin/tag-renamer.c:60
+msgid "Artist - Title"
+msgstr "Artifex - Titulus"
+
+#: ../thunar-plugin/tag-renamer.c:61
+msgid "Track - Title"
+msgstr "Tractus - Titulus"
+
+#: ../thunar-plugin/tag-renamer.c:62
+msgid "Track - Artist - Title"
+msgstr "Tractus - Artifex - Titulus"
+
+#: ../thunar-plugin/tag-renamer.c:63
+msgid "Track. Title"
+msgstr "Tractus. Titulus"
+
+#: ../thunar-plugin/tag-renamer.c:64
+msgid "Track. Artist - Title"
+msgstr "Tractus. Artifex - Titulus"
+
+#: ../thunar-plugin/tag-renamer.c:65
+msgid "Artist - Track - Title"
+msgstr "Artifex - Tractus - Titulus"
+
+#: ../thunar-plugin/tag-renamer.c:67
+msgid "Custom"
+msgstr "Ad arbitrium"
+
+#. Custom format
+#: ../thunar-plugin/tag-renamer.c:243
+msgid "Cust_om format:"
+msgstr "F_orma ad arbitrium:"
+
+#. Format label
+#: ../thunar-plugin/tag-renamer.c:272
+msgid "_Format:"
+msgstr "_Forma:"
+
+#: ../thunar-plugin/tag-renamer.c:314
+msgid "_Underscores"
+msgstr "_Sublīneae"
+
+#: ../thunar-plugin/tag-renamer.c:316
+msgid ""
+"Activating this option will replace all spaces in the target filename with "
+"underscores."
+msgstr "In novō nōmine plicae mūtā omnia spatia in sublīneās."
+
+#: ../thunar-plugin/tag-renamer.c:321
+msgid "_Lowercase"
+msgstr "Litterae _minusculae"
+
+#: ../thunar-plugin/tag-renamer.c:323
+msgid ""
+"If you activate this, the resulting filename will only contain lowercase "
+"letters."
+msgstr "Mūtā omnēs litterās novī nōminis plicae in minusculās."
+
+#: ../thunar-plugin/tag-renamer.c:466 ../thunar-plugin/audio-tags-page.c:183
+msgid "Unknown Artist"
+msgstr "Artifex ignōtus"
+
+#: ../thunar-plugin/tag-renamer.c:474 ../thunar-plugin/audio-tags-page.c:209
+msgid "Unknown Title"
+msgstr "Titulus ignōtus"
+
+#. Edit tags action
+#: ../thunar-plugin/tag-renamer.c:629
+msgid "Edit _Tags"
+msgstr "Mūtā _pittacia"
+
+#: ../thunar-plugin/tag-renamer.c:629
+msgid "Edit ID3/OGG tags of this file."
+msgstr "Mūtā pittacia ID3/OGG huius plicae."
+
+#: ../thunar-plugin/tag-renamer.c:648
+msgid "Tag Help"
+msgstr "Auxilium dē pittaciīs"
+
+#: ../thunar-plugin/tag-renamer.c:659
+msgid "Artist"
+msgstr "Artifex"
+
+#: ../thunar-plugin/tag-renamer.c:660
+msgid "Album"
+msgstr "Album"
+
+#: ../thunar-plugin/tag-renamer.c:660
+msgid "Genre"
+msgstr "Genus"
+
+#: ../thunar-plugin/tag-renamer.c:661
+msgid "Track number"
+msgstr "Numerus tractūs"
+
+#: ../thunar-plugin/tag-renamer.c:661
+msgid "Year"
+msgstr "Annus"
+
+#: ../thunar-plugin/tag-renamer.c:662
+msgid "Comment"
+msgstr "Annotātiō"
+
+#: ../thunar-plugin/tag-renamer.c:719
+msgid "Audio Tags"
+msgstr "Pittacia sonī"
+
+#: ../thunar-plugin/audio-tags-page.c:196
+msgid "Unknown Album"
+msgstr "Album ignōtum"
+
+#: ../thunar-plugin/audio-tags-page.c:328
+msgid "<b>Track:</b>"
+msgstr "<b>Numerus tractūs:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:338
+msgid "Enter the track number here."
+msgstr "Scrībe numerum tractūs."
+
+#: ../thunar-plugin/audio-tags-page.c:347
+msgid "<b>Year:</b>"
+msgstr "<b>Annus:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:357
+msgid "Enter the release year here."
+msgstr "Scrībe annum ēditiōnis."
+
+#: ../thunar-plugin/audio-tags-page.c:366
+msgid "<b>Artist:</b>"
+msgstr "<b>Artifex:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:373
+msgid "Enter the name of the artist or author of this file here."
+msgstr "Scrībe nōmen artificis aut auctōris huius plicae."
+
+#: ../thunar-plugin/audio-tags-page.c:382
+msgid "<b>Title:</b>"
+msgstr "<b>Titulus:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:389
+msgid "Enter the song title here."
+msgstr "Scrībe titulum carminis."
+
+#: ../thunar-plugin/audio-tags-page.c:397
+msgid "<b>Album:</b>"
+msgstr "<b>Album:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:404
+msgid "Enter the album/record title here."
+msgstr "Scrībe titulum albī."
+
+#: ../thunar-plugin/audio-tags-page.c:412
+msgid "<b>Comment:</b>"
+msgstr "<b>Annotātiō:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:419
+msgid "Enter your comments here."
+msgstr "Scrībe annotātiōnēs tuās."
+
+#: ../thunar-plugin/audio-tags-page.c:427
+msgid "<b>Genre:</b>"
+msgstr "<b>Genus:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:434
+msgid "Select or enter the genre of this song here."
+msgstr "Sēlige aut scrībe genus huius carminis."
+
+#: ../thunar-plugin/audio-tags-page.c:528
+msgid "Audio"
+msgstr "Sonus"
+
+#. Set up the dialog
+#: ../thunar-plugin/audio-tags-page.c:563
+msgid "Edit Tags"
+msgstr "Mūtā pittacia"
+
+#: ../thunar-plugin/audio-tags-page.c:566
+msgid "_Cancel"
+msgstr "_Rescinde"
+
+#. Create save button
+#. Save button
+#: ../thunar-plugin/audio-tags-page.c:577
+#: ../thunar-plugin/audio-tags-page.c:1204
+msgid "_Save"
+msgstr "_Servā"
+
+#. Create dialog
+#: ../thunar-plugin/audio-tags-page.c:982
+msgid "Audio Information"
+msgstr "Īnfōrmātiō dē sonō"
+
+#: ../thunar-plugin/audio-tags-page.c:985
+msgid "_Close"
+msgstr "_Claude"
+
+#: ../thunar-plugin/audio-tags-page.c:991
+#, c-format
+msgid "%d:%02d Minutes"
+msgstr "%d:%02d minūtae"
+
+#: ../thunar-plugin/audio-tags-page.c:992
+#, c-format
+msgid "%d KBit/s"
+msgstr "%d KBit/s"
+
+#: ../thunar-plugin/audio-tags-page.c:993
+#, c-format
+msgid "%d Hz"
+msgstr "%d Hz"
+
+#: ../thunar-plugin/audio-tags-page.c:1017
+msgid "<b>Filename:</b>"
+msgstr "<b>Nōmen plicae:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:1030
+msgid "<b>Filesize:</b>"
+msgstr "<b>Magnitūdō plicae:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:1043
+msgid "<b>MIME Type:</b>"
+msgstr "<b>Genus MIME:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:1056
+msgid "<b>Bitrate:</b>"
+msgstr "<b>Bit ratiō:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:1069
+msgid "<b>Samplerate:</b>"
+msgstr "<b>Ratiō speciminum:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:1082
+msgid "<b>Channels:</b>"
+msgstr "<b>Canālēs:</b>"
+
+#: ../thunar-plugin/audio-tags-page.c:1095
+msgid "<b>Length:</b>"
+msgstr "<b>Dūrātiō:</b>"
+
+#. Info button
+#: ../thunar-plugin/audio-tags-page.c:1195
+msgid "_Information"
+msgstr "Īn_fōrmātiō"
+
+#: ../thunar-plugin/audio-tags-page.c:1196
+msgid "Display more detailed information about this audio file."
+msgstr "Ostende plēniōrem īnfōrmātiōnem dē hāc plicā sonī."
+
+#: ../thunar-plugin/audio-tags-page.c:1205
+msgid "Save audio tags."
+msgstr "Servā pittacia sonī."
